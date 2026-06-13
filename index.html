@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cuenta Ruperta - Fácil de revisar</title>
+  <title>Cuenta Edith - Fácil de revisar</title>
   <style>
     * { box-sizing: border-box; }
     :root {
@@ -140,10 +140,10 @@
 <body>
   <main class="app">
     <section class="top">
-      <h1>💸 Cuenta Ruperta</h1>
+      <h1>💸 Cuenta Edith</h1>
       <p class="sub">
         Lista fija desde <b id="fechaInicioTexto">cargando...</b>.
-        <b style="color:#86efac">Verde</b> = a favor de Ruperta / positivo.
+        <b style="color:#86efac">Verde</b> = a favor de Edith / positivo.
         <b style="color:#fca5a5">Rojo</b> = rebajar / negativo.
         <b style="color:#fde68a">Amarillo</b> = pendiente de revisar porque falta precio o falta confirmar.
       </p>
@@ -176,7 +176,7 @@
         <input id="buscador" type="search" placeholder="Buscar por fecha, descripción, estado, monto..." oninput="renderizar()" />
         <select id="filtro" onchange="renderizar()">
           <option value="todo">Mostrar todo</option>
-          <option value="positivo">Solo positivo / a favor de Ruperta</option>
+          <option value="positivo">Solo positivo / a favor de Edith</option>
           <option value="negativo">Solo rebajar / negativo</option>
           <option value="pendiente">Solo pendiente de revisar</option>
           <option value="suma">Solo los que suman</option>
@@ -193,8 +193,8 @@
         Los pendientes quedan visibles pero no entran al total mientras <code>suma</code> esté en <code>false</code>.
       </p>
       <div class="mini-grid">
-        <div class="ayuda"><b>positivo:</b><br><code>estado: "positivo"</code><br>A favor de Ruperta, o sea monto que cuenta para ella.</div>
-        <div class="ayuda"><b>negativo:</b><br><code>estado: "negativo"</code><br>Rebajar, pago, efectivo dado o monto contra Ruperta.</div>
+        <div class="ayuda"><b>positivo:</b><br><code>estado: "positivo"</code><br>A favor de Edith, o sea monto que cuenta para ella.</div>
+        <div class="ayuda"><b>negativo:</b><br><code>estado: "negativo"</code><br>Rebajar, pago, efectivo dado o monto contra Edith.</div>
         <div class="ayuda"><b>pendiente:</b><br><code>estado: "pendiente"</code><br>Falta precio o falta confirmar. Visible, pero no suma.</div>
       </div>
     </section>
@@ -212,15 +212,15 @@
      * EDITAR AQUÍ NADA MÁS ✅
      *
      * Estados permitidos:
-     * - positivo  = a favor de Ruperta
+     * - positivo  = a favor de Edith
      * - negativo  = rebajar / negativo
      * - pendiente = pendiente de revisar porque falta precio o confirmación
      *
      * Ejemplo positivo:
-     * { fecha: "10/06/26", estado: "positivo", desc: "Yo le debo a Ruperta", hnl: 200, usd: 0, suma: true },
+     * { fecha: "10/06/26", estado: "positivo", desc: "Yo le debo a Edith", hnl: 200, usd: 0, suma: true },
      *
      * Ejemplo negativo:
-     * { fecha: "10/06/26", estado: "negativo", desc: "Efectivo le di a Ruperta", hnl: 500, usd: 0, suma: true },
+     * { fecha: "10/06/26", estado: "negativo", desc: "Efectivo le di a Edith", hnl: 500, usd: 0, suma: true },
      *
      * Ejemplo pendiente:
      * { fecha: "10/06/26", estado: "pendiente", desc: "Falta precio", hnl: 0, usd: 0, suma: false },
@@ -269,7 +269,7 @@
   {
     "fecha": "18/02/26",
     "estado": "positivo",
-    "desc": "Le tengo a Ruperta $50",
+    "desc": "Le tengo a Edith $50",
     "hnl": 0.0,
     "usd": 50.0,
     "suma": true
@@ -277,7 +277,7 @@
   {
     "fecha": "19/02/26",
     "estado": "positivo",
-    "desc": "Pikachu CAEX: le debo a Ruperta, falta precio",
+    "desc": "Pikachu CAEX: le debo a Edith, falta precio",
     "hnl": 550.0,
     "usd": 0.0,
     "suma": true
@@ -301,7 +301,7 @@
   {
     "fecha": "22/02/26",
     "estado": "negativo",
-    "desc": "5,000 efectivo le di a Ruperta",
+    "desc": "5,000 efectivo le di a Edith",
     "hnl": 5000.0,
     "usd": 0.0,
     "suma": true
@@ -309,7 +309,7 @@
   {
     "fecha": "24/02/26",
     "estado": "positivo",
-    "desc": "Me tenés 280 L le debo a Ruperta de 7 llaveros de metro",
+    "desc": "Me tenés 280 L le debo a Edith de 7 llaveros de metro",
     "hnl": 280.0,
     "usd": 0.0,
     "suma": true
@@ -373,7 +373,7 @@
   {
     "fecha": "08/03/26",
     "estado": "negativo",
-    "desc": "5,000 efectivo le di a Ruperta",
+    "desc": "5,000 efectivo le di a Edith",
     "hnl": 5000.0,
     "usd": 0.0,
     "suma": true
@@ -445,7 +445,7 @@
   {
     "fecha": "14/03/26",
     "estado": "negativo",
-    "desc": "Ruperta me debe a mí de Mariela",
+    "desc": "Edith me debe a mí de Mariela",
     "hnl": 1587.0,
     "usd": 0.0,
     "suma": true
@@ -501,7 +501,7 @@
   {
     "fecha": "15/03/26",
     "estado": "negativo",
-    "desc": "Bici eléctrica: Ruperta me debe de bici",
+    "desc": "Bici eléctrica: Edith me debe de bici",
     "hnl": 0.0,
     "usd": 180.0,
     "suma": true
@@ -509,7 +509,7 @@
   {
     "fecha": "15/03/26",
     "estado": "positivo",
-    "desc": "Ruperta me dio 1,587 L del 14 de marzo",
+    "desc": "Edith me dio 1,587 L del 14 de marzo",
     "hnl": 1587.0,
     "usd": 0.0,
     "suma": true
@@ -589,7 +589,7 @@
   {
     "fecha": "29/03/26",
     "estado": "negativo",
-    "desc": "5,000 le di a Ruperta en efectivo",
+    "desc": "5,000 le di a Edith en efectivo",
     "hnl": 5000.0,
     "usd": 0.0,
     "suma": true
@@ -805,7 +805,7 @@
   {
     "fecha": "31/05/26",
     "estado": "positivo",
-    "desc": "Recibido de parte de Ruperta por Atlántida",
+    "desc": "Recibido de parte de Edith por Atlántida",
     "hnl": 13000.0,
     "usd": 0.0,
     "suma": true
@@ -996,7 +996,7 @@
     }
 
     function nombreEstado(estado) {
-      if (estado === 'positivo') return 'A FAVOR DE RUPERTA · POSITIVO';
+      if (estado === 'positivo') return 'A FAVOR DE Edith · POSITIVO';
       if (estado === 'negativo') return 'REBAJAR · NEGATIVO';
       return 'PENDIENTE DE REVISAR · NO SUMA';
     }
@@ -1086,13 +1086,13 @@
       const difUsd = positivoUsd - negativoUsd;
 
       document.getElementById('balanceHnl').textContent = difHnl > 0
-        ? 'A favor de Ruperta ' + formatoHNL(difHnl)
+        ? 'A favor de Edith ' + formatoHNL(difHnl)
         : difHnl < 0
           ? 'Rebajar / negativo ' + formatoHNL(Math.abs(difHnl))
           : 'Sin diferencia en Lempiras';
 
       document.getElementById('balanceUsd').textContent = difUsd > 0
-        ? 'A favor de Ruperta ' + formatoUSD(difUsd)
+        ? 'A favor de Edith ' + formatoUSD(difUsd)
         : difUsd < 0
           ? 'Rebajar / negativo ' + formatoUSD(Math.abs(difUsd))
           : 'Sin diferencia en Dólares';
@@ -1110,9 +1110,9 @@
       if (primera) document.getElementById('fechaInicioTexto').textContent = fechaLarga(primera);
 
       document.getElementById('resumenTexto').textContent =
-`📌 RESUMEN CUENTA RUPERTA
+`📌 RESUMEN CUENTA Edith
 
-🟢 A favor de Ruperta / positivo:
+🟢 A favor de Edith / positivo:
 HNL: ${formatoHNL(positivoHnl)}
 USD: ${formatoUSD(positivoUsd)}
 
